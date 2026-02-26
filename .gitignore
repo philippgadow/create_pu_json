@@ -1,0 +1,25 @@
+# Ignore CMSSW work area (large, auto-generated)
+cmssw_area/
+
+# Brilcalc virtual environment
+brilcalc_env/
+
+# Large file temp storage
+tmp/
+
+# Input and output files (regenerable)
+inputs/
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
